@@ -1,0 +1,30 @@
+{
+  "model": "GFX100S",
+  "slug": "gfx100s",
+  "processor": "Unknown",
+  "file": "GXUP0004.DAT",
+  "version": "2.19",
+  "kind": 6,
+  "status": "READ-ONLY",
+  "sha256": "ea997915ac5accc79699392b47909bb29506f66ec8d571e5804dd1fb0408fd12",
+  "streams": [
+    {
+      "file": "stream_00_0x260274.bin",
+      "offsetHex": "0x260274",
+      "wordBits": 32,
+      "baseHex": "0x1021000",
+      "entryHex": "0x12c9a80",
+      "gzName": "stream_00_0x260274.c.gz",
+      "funcs": 1
+    },
+    {
+      "file": "stream_01_0x620274.bin",
+      "offsetHex": "0x620274",
+      "wordBits": 32,
+      "baseHex": "0x1f28000",
+      "entryHex": "0x21a8d98",
+      "gzName": "stream_01_0x620274.c.gz",
+      "funcs": 1
+    }
+  ]
+}
